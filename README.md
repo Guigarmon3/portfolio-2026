@@ -2,6 +2,10 @@
 
 Portfolio personal bilingüe (ES/EN) para presentar mi trabajo como desarrollador de software. Reúne proyectos, trayectoria, herramientas y contacto en una experiencia de una sola página, con navegación por secciones, estética de noche suave y movimiento medido.
 
+**Web:** <https://guigarmon3.online>
+
+![Portfolio 2026 — portada](docs/preview.png)
+
 ## Qué es
 
 Una web de presentación personal que funciona como carta de trabajo y como escaparate de la forma en que entiendo el desarrollo: producto cuidado, interfaces claras y detalle en la interacción.
