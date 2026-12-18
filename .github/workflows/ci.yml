@@ -19,16 +19,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Descarga el portfolio
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Descarga Meridiano (lo necesita el build)
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           repository: Guigarmon3/meridiano
           path: meridiano
 
       - name: Prepara Node
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v7
         with:
           node-version: 24
           cache: npm
